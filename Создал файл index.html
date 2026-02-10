@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/auth.css">
+    <title>Авторизация - Система лояльности</title>
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <!-- ШАПКА -->
+                <div class="text-center mb-4">
+                    <h1 class="text-primary">Система лояльности "Кофе Хауз"</h1>
+                    <h3>Лабораторная работа №4</h3>
+                    <p class="lead">Внедрение информационных систем</p>
+                </div>
+
+                <!-- ОСНОВНАЯ ФОРМА -->
+                <div class="card shadow-lg">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">Форма авторизации</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- ЛЕВАЯ КОЛОНКА - Выбор роли -->
+                            <div class="col-md-4 border-end">
+                                <h5>Выберите роль:</h5>
+                                <div class="mb-3">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="role" id="admin" checked>
+                                        <label class="form-check-label" for="admin">
+                                            <strong>Администратор</strong>
+                                            <small class="d-block text-muted">Полный доступ</small>
+                                        </label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="role" id="manager">
+                                        <label class="form-check-label" for="manager">
+                                            <strong>Менеджер</strong>
+                                            <small class="d-block text-muted">Управление меню</small>
+                                        </label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="role" id="user">
+                                        <label class="form-check-label" for="user">
+                                            <strong>Пользователь</strong>
+                                            <small class="d-block text-muted">Пополнение баланса</small>
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="guest">
+                                        <label class="form-check-label" for="guest">
+                                            <strong>Гость</strong>
+                                            <small class="d-block text-muted">Только просмотр</small>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ЦЕНТРАЛЬНАЯ КОЛОНКА - Поля ввода -->
+                            <div class="col-md-5">
+                                <h5>Данные для входа:</h5>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email адрес</label>
+                                    <input type="email" class="form-control" id="email" 
+                                           placeholder="Введите email" required>
+                                    <div class="form-text">Используйте тестовые данные ниже</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="password" class="form-label">Пароль</label>
+                                    <input type="password" class="form-control" id="password" 
+                                           placeholder="Введите пароль" required>
+                                </div>
+                                
+                                <button type="button" class="btn btn-primary w-100" id="loginBtn">
+                                    <i class="bi bi-box-arrow-in-right"></i> Войти в систему
+                                </button>
+                            </div>
+
+                            <!-- ПРАВАЯ КОЛОНКА - Информация -->
+                            <div class="col-md-3">
+                                <h5>Информация:</h5>
+                                <div class="alert alert-info">
+                                    <h6><i class="bi bi-info-circle"></i> Тестовые данные:</h6>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Админ:</strong><br>admin@cafe.ru<br>Opa*!g</li>
+                                        <li><strong>Менеджер:</strong><br>manager@cafe.ru<br>Kla5%</li>
+                                        <li><strong>Пользователь:</strong><br>anna.p@mail.ru<br>Slko4&</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <small class="text-muted">
+                            Студент: Аушакимов Илья Сергеевич, группа 38 | Колледж Метростроя
+                        </small>
+                    </div>
+                </div>
+
+                <!-- КНОПКИ ДЛЯ ПЕРЕХОДА (для тестирования) -->
+                <div class="text-center mt-4">
+                    <a href="admin.html" class="btn btn-success me-2">
+                        <i class="bi bi-speedometer2"></i> Перейти в админ-панель
+                    </a>
+                    <a href="user_add.html" class="btn btn-warning">
+                        <i class="bi bi-plus-circle"></i> Перейти к форме добавления товара
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключаем Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <!-- Подключаем наш JavaScript -->
+    <script src="js/auth.js"></script>
+</body>
+</html>
